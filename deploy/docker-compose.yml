@@ -1,0 +1,78 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: tracegate
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tracegate}
+      POSTGRES_DB: tracegate
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U tracegate"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  api:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.backend
+    environment: &backend-env
+      TRACEGATE_DATABASE_URL: postgresql+psycopg://tracegate:${POSTGRES_PASSWORD:-tracegate}@db:5432/tracegate
+      TRACEGATE_SANDBOX: docker
+      TRACEGATE_SANDBOX_IMAGE: tracegate-sandbox:0.1.0
+      TRACEGATE_DEV_AUTH: "false"
+      TRACEGATE_SESSION_SECRET: ${TRACEGATE_SESSION_SECRET:?set TRACEGATE_SESSION_SECRET}
+      TRACEGATE_PUBLIC_URL: ${TRACEGATE_PUBLIC_URL:-https://tracegate.example.com}
+      TRACEGATE_GITHUB_APP_ID: ${TRACEGATE_GITHUB_APP_ID:-}
+      TRACEGATE_GITHUB_PRIVATE_KEY: ${TRACEGATE_GITHUB_PRIVATE_KEY:-}
+      TRACEGATE_GITHUB_WEBHOOK_SECRET: ${TRACEGATE_GITHUB_WEBHOOK_SECRET:-}
+      TRACEGATE_GITHUB_CLIENT_ID: ${TRACEGATE_GITHUB_CLIENT_ID:-}
+      TRACEGATE_GITHUB_CLIENT_SECRET: ${TRACEGATE_GITHUB_CLIENT_SECRET:-}
+    volumes:
+      - repos:/repos
+    depends_on:
+      db:
+        condition: service_healthy
+
+  worker:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.backend
+    command: ["tracegate", "worker"]
+    environment: *backend-env
+    volumes:
+      - repos:/repos
+      - /var/run/docker.sock:/var/run/docker.sock
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile.web
+    environment:
+      BACKEND_URL: http://api:8000
+    depends_on:
+      - api
+
+  caddy:
+    image: caddy:2-alpine
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      TRACEGATE_DOMAIN: ${TRACEGATE_DOMAIN:-localhost}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - web
+
+volumes:
+  db-data:
+  repos:
+  caddy-data:
+  caddy-config:

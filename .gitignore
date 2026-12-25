@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+coverage.xml
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+test-results/
+playwright-report/
+blob-report/
+
+# Local runtime
+*.db
+*.sqlite3
+.env
+*.log
+.tracegate-demo/
+
+# Generated evaluation artifact (copy lives in docs/eval-report.json)
+backend/eval-report.json

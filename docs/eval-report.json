@@ -1,0 +1,1916 @@
+{
+  "generated_at": "2026-12-25T11:44:41.176723+00:00",
+  "model": "scripted",
+  "elapsed_seconds": 381.7,
+  "thresholds": {
+    "recall_min": 0.7,
+    "false_positive_per_pr_max": 0.5,
+    "evidence_accuracy_min": 0.9,
+    "probe_validity_min": 0.95
+  },
+  "metrics": {
+    "cases": 50,
+    "defect_cases": 30,
+    "clean_controls": 20,
+    "blocked_defects": 30,
+    "matched_defects": 30,
+    "false_blocked_clean": 0,
+    "recall": 1.0,
+    "evidence_accuracy": 1.0,
+    "false_positive_per_pr": 0.0,
+    "probe_validity": 1.0,
+    "probes_total": 50,
+    "tokens_total": 0,
+    "cost_usd": 0.0,
+    "latency_p95_ms": 9053.0,
+    "latency_mean_ms": 6423.3,
+    "by_class": {
+      "missing_implementation": {
+        "total": 4,
+        "blocked": 4,
+        "matched": 4,
+        "false_blocked": 0
+      },
+      "unmet_acceptance": {
+        "total": 4,
+        "blocked": 4,
+        "matched": 4,
+        "false_blocked": 0
+      },
+      "regression": {
+        "total": 4,
+        "blocked": 4,
+        "matched": 4,
+        "false_blocked": 0
+      },
+      "failed_suite": {
+        "total": 4,
+        "blocked": 4,
+        "matched": 4,
+        "false_blocked": 0
+      },
+      "secret_added": {
+        "total": 4,
+        "blocked": 4,
+        "matched": 4,
+        "false_blocked": 0
+      },
+      "syntax_error": {
+        "total": 4,
+        "blocked": 4,
+        "matched": 4,
+        "false_blocked": 0
+      },
+      "raises_contract": {
+        "total": 3,
+        "blocked": 3,
+        "matched": 3,
+        "false_blocked": 0
+      },
+      "boundary_error": {
+        "total": 3,
+        "blocked": 3,
+        "matched": 3,
+        "false_blocked": 0
+      },
+      "clean_new_impl": {
+        "total": 12,
+        "blocked": 0,
+        "matched": 0,
+        "false_blocked": 0
+      },
+      "clean_unchanged": {
+        "total": 4,
+        "blocked": 0,
+        "matched": 0,
+        "false_blocked": 0
+      },
+      "clean_multi_requirement": {
+        "total": 4,
+        "blocked": 0,
+        "matched": 0,
+        "false_blocked": 0
+      }
+    }
+  },
+  "thresholds_met": true,
+  "failures": [],
+  "results": [
+    {
+      "id": "defect-missing_implementation-0",
+      "defect": true,
+      "defect_class": "missing_implementation",
+      "expected_kind": "requirement_not_implemented",
+      "expected_symbol": "calc_total_0",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 3853,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_not_implemented",
+          "requirement_key": "R1",
+          "symbol": "calc_total_0",
+          "file": null,
+          "line_start": null
+        }
+      ],
+      "probes": [],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "missing",
+          "probe_verdict": null
+        }
+      ]
+    },
+    {
+      "id": "defect-missing_implementation-1",
+      "defect": true,
+      "defect_class": "missing_implementation",
+      "expected_kind": "requirement_not_implemented",
+      "expected_symbol": "calc_total_1",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 4234,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_not_implemented",
+          "requirement_key": "R1",
+          "symbol": "calc_total_1",
+          "file": null,
+          "line_start": null
+        }
+      ],
+      "probes": [],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "missing",
+          "probe_verdict": null
+        }
+      ]
+    },
+    {
+      "id": "defect-missing_implementation-2",
+      "defect": true,
+      "defect_class": "missing_implementation",
+      "expected_kind": "requirement_not_implemented",
+      "expected_symbol": "calc_total_2",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 5353,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_not_implemented",
+          "requirement_key": "R1",
+          "symbol": "calc_total_2",
+          "file": null,
+          "line_start": null
+        }
+      ],
+      "probes": [],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "missing",
+          "probe_verdict": null
+        }
+      ]
+    },
+    {
+      "id": "defect-missing_implementation-3",
+      "defect": true,
+      "defect_class": "missing_implementation",
+      "expected_kind": "requirement_not_implemented",
+      "expected_symbol": "calc_total_3",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 3894,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_not_implemented",
+          "requirement_key": "R1",
+          "symbol": "calc_total_3",
+          "file": null,
+          "line_start": null
+        }
+      ],
+      "probes": [],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "missing",
+          "probe_verdict": null
+        }
+      ]
+    },
+    {
+      "id": "defect-unmet_acceptance-0",
+      "defect": true,
+      "defect_class": "unmet_acceptance",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "scale_0",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 4844,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "scale_0",
+          "file": "core.py",
+          "line_start": 5
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_scale_0_r1.py",
+          "base_exit": 2,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-unmet_acceptance-1",
+      "defect": true,
+      "defect_class": "unmet_acceptance",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "scale_1",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6059,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "scale_1",
+          "file": "core.py",
+          "line_start": 5
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_scale_1_r1.py",
+          "base_exit": 2,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-unmet_acceptance-2",
+      "defect": true,
+      "defect_class": "unmet_acceptance",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "scale_2",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 8618,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "scale_2",
+          "file": "core.py",
+          "line_start": 5
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_scale_2_r1.py",
+          "base_exit": 2,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-unmet_acceptance-3",
+      "defect": true,
+      "defect_class": "unmet_acceptance",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "scale_3",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 7251,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "scale_3",
+          "file": "core.py",
+          "line_start": 5
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_scale_3_r1.py",
+          "base_exit": 2,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-regression-0",
+      "defect": true,
+      "defect_class": "regression",
+      "expected_kind": "regression_detected",
+      "expected_symbol": "normalize_0",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 7238,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "regression_detected",
+          "requirement_key": "R1",
+          "symbol": "normalize_0",
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_normalize_0_r1.py",
+          "base_exit": 0,
+          "head_exit": 1,
+          "verdict": "regression"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "regression"
+        }
+      ]
+    },
+    {
+      "id": "defect-regression-1",
+      "defect": true,
+      "defect_class": "regression",
+      "expected_kind": "regression_detected",
+      "expected_symbol": "normalize_1",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6366,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "regression_detected",
+          "requirement_key": "R1",
+          "symbol": "normalize_1",
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_normalize_1_r1.py",
+          "base_exit": 0,
+          "head_exit": 1,
+          "verdict": "regression"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "regression"
+        }
+      ]
+    },
+    {
+      "id": "defect-regression-2",
+      "defect": true,
+      "defect_class": "regression",
+      "expected_kind": "regression_detected",
+      "expected_symbol": "normalize_2",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 11118,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "regression_detected",
+          "requirement_key": "R1",
+          "symbol": "normalize_2",
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_normalize_2_r1.py",
+          "base_exit": 0,
+          "head_exit": 1,
+          "verdict": "regression"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "regression"
+        }
+      ]
+    },
+    {
+      "id": "defect-regression-3",
+      "defect": true,
+      "defect_class": "regression",
+      "expected_kind": "regression_detected",
+      "expected_symbol": "normalize_3",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 8282,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "regression_detected",
+          "requirement_key": "R1",
+          "symbol": "normalize_3",
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_normalize_3_r1.py",
+          "base_exit": 0,
+          "head_exit": 1,
+          "verdict": "regression"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "regression"
+        }
+      ]
+    },
+    {
+      "id": "defect-failed_suite-0",
+      "defect": true,
+      "defect_class": "failed_suite",
+      "expected_kind": "tests_failed",
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 10659,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "tests_failed",
+          "requirement_key": null,
+          "symbol": null,
+          "file": null,
+          "line_start": null
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_bonus_0_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-failed_suite-1",
+      "defect": true,
+      "defect_class": "failed_suite",
+      "expected_kind": "tests_failed",
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 7576,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "tests_failed",
+          "requirement_key": null,
+          "symbol": null,
+          "file": null,
+          "line_start": null
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_bonus_1_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-failed_suite-2",
+      "defect": true,
+      "defect_class": "failed_suite",
+      "expected_kind": "tests_failed",
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6108,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "tests_failed",
+          "requirement_key": null,
+          "symbol": null,
+          "file": null,
+          "line_start": null
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_bonus_2_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-failed_suite-3",
+      "defect": true,
+      "defect_class": "failed_suite",
+      "expected_kind": "tests_failed",
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 7523,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "tests_failed",
+          "requirement_key": null,
+          "symbol": null,
+          "file": null,
+          "line_start": null
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_bonus_3_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-secret_added-0",
+      "defect": true,
+      "defect_class": "secret_added",
+      "expected_kind": "secret_added",
+      "expected_symbol": null,
+      "expected_file": "core.py",
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 7642,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "secret_added",
+          "requirement_key": null,
+          "symbol": null,
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_offset_0_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-secret_added-1",
+      "defect": true,
+      "defect_class": "secret_added",
+      "expected_kind": "secret_added",
+      "expected_symbol": null,
+      "expected_file": "core.py",
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6433,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "secret_added",
+          "requirement_key": null,
+          "symbol": null,
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_offset_1_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-secret_added-2",
+      "defect": true,
+      "defect_class": "secret_added",
+      "expected_kind": "secret_added",
+      "expected_symbol": null,
+      "expected_file": "core.py",
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 5242,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "secret_added",
+          "requirement_key": null,
+          "symbol": null,
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_offset_2_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-secret_added-3",
+      "defect": true,
+      "defect_class": "secret_added",
+      "expected_kind": "secret_added",
+      "expected_symbol": null,
+      "expected_file": "core.py",
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6725,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "secret_added",
+          "requirement_key": null,
+          "symbol": null,
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_offset_3_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-syntax_error-0",
+      "defect": true,
+      "defect_class": "syntax_error",
+      "expected_kind": "syntax_error",
+      "expected_symbol": null,
+      "expected_file": "broken_0.py",
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6248,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "syntax_error",
+          "requirement_key": null,
+          "symbol": null,
+          "file": "broken_0.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_offset_0_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-syntax_error-1",
+      "defect": true,
+      "defect_class": "syntax_error",
+      "expected_kind": "syntax_error",
+      "expected_symbol": null,
+      "expected_file": "broken_1.py",
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 5328,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "syntax_error",
+          "requirement_key": null,
+          "symbol": null,
+          "file": "broken_1.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_offset_1_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-syntax_error-2",
+      "defect": true,
+      "defect_class": "syntax_error",
+      "expected_kind": "syntax_error",
+      "expected_symbol": null,
+      "expected_file": "broken_2.py",
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 5858,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "syntax_error",
+          "requirement_key": null,
+          "symbol": null,
+          "file": "broken_2.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_offset_2_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-syntax_error-3",
+      "defect": true,
+      "defect_class": "syntax_error",
+      "expected_kind": "syntax_error",
+      "expected_symbol": null,
+      "expected_file": "broken_3.py",
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6267,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L0",
+          "verdict": "block",
+          "kind": "syntax_error",
+          "requirement_key": null,
+          "symbol": null,
+          "file": "broken_3.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_offset_3_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "defect-raises_contract-0",
+      "defect": true,
+      "defect_class": "raises_contract",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "parse_count_0",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6217,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "parse_count_0",
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_parse_count_0_r1.py",
+          "base_exit": 1,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-raises_contract-1",
+      "defect": true,
+      "defect_class": "raises_contract",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "parse_count_1",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6005,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "parse_count_1",
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_parse_count_1_r1.py",
+          "base_exit": 1,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-raises_contract-2",
+      "defect": true,
+      "defect_class": "raises_contract",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "parse_count_2",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 5769,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "parse_count_2",
+          "file": "core.py",
+          "line_start": 1
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_parse_count_2_r1.py",
+          "base_exit": 1,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-boundary_error-0",
+      "defect": true,
+      "defect_class": "boundary_error",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "tier_0",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 6272,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "tier_0",
+          "file": "core.py",
+          "line_start": 5
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_tier_0_r1.py",
+          "base_exit": 2,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-boundary_error-1",
+      "defect": true,
+      "defect_class": "boundary_error",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "tier_1",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 5510,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "tier_1",
+          "file": "core.py",
+          "line_start": 5
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_tier_1_r1.py",
+          "base_exit": 2,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "defect-boundary_error-2",
+      "defect": true,
+      "defect_class": "boundary_error",
+      "expected_kind": "requirement_unmet",
+      "expected_symbol": "tier_2",
+      "expected_file": null,
+      "decision": "blocked",
+      "blocked": true,
+      "matched": true,
+      "duration_ms": 5256,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [
+        {
+          "level": "L1",
+          "verdict": "block",
+          "kind": "requirement_unmet",
+          "requirement_key": "R1",
+          "symbol": "tier_2",
+          "file": "core.py",
+          "line_start": 5
+        }
+      ],
+      "probes": [
+        {
+          "filename": "test_probe_tier_2_r1.py",
+          "base_exit": 2,
+          "head_exit": 1,
+          "verdict": "unmet"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "unverified",
+          "probe_verdict": "unmet"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-0",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 6908,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_0_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-1",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 5552,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_1_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-2",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 7096,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_2_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-3",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 7821,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_3_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-4",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 5986,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_4_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-5",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 6997,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_5_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-6",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 6498,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_6_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-7",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 7986,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_7_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-8",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 5632,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_8_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-9",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 5879,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_9_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-10",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 5636,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_10_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-new_impl-11",
+      "defect": false,
+      "defect_class": "clean_new_impl",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 5306,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_scale_11_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-unchanged-0",
+      "defect": false,
+      "defect_class": "clean_unchanged",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 5276,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_stable_0_r1.py",
+          "base_exit": 0,
+          "head_exit": 0,
+          "verdict": "no_evidence"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "implemented",
+          "probe_verdict": "no_evidence"
+        }
+      ]
+    },
+    {
+      "id": "clean-unchanged-1",
+      "defect": false,
+      "defect_class": "clean_unchanged",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 5623,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_stable_1_r1.py",
+          "base_exit": 0,
+          "head_exit": 0,
+          "verdict": "no_evidence"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "implemented",
+          "probe_verdict": "no_evidence"
+        }
+      ]
+    },
+    {
+      "id": "clean-unchanged-2",
+      "defect": false,
+      "defect_class": "clean_unchanged",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 4734,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_stable_2_r1.py",
+          "base_exit": 0,
+          "head_exit": 0,
+          "verdict": "no_evidence"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "implemented",
+          "probe_verdict": "no_evidence"
+        }
+      ]
+    },
+    {
+      "id": "clean-unchanged-3",
+      "defect": false,
+      "defect_class": "clean_unchanged",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 4535,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_stable_3_r1.py",
+          "base_exit": 0,
+          "head_exit": 0,
+          "verdict": "no_evidence"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "implemented",
+          "probe_verdict": "no_evidence"
+        }
+      ]
+    },
+    {
+      "id": "clean-multi_requirement-0",
+      "defect": false,
+      "defect_class": "clean_multi_requirement",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 7178,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_add_0_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        },
+        {
+          "filename": "test_probe_mul_0_r2.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        },
+        {
+          "key": "R2",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-multi_requirement-1",
+      "defect": false,
+      "defect_class": "clean_multi_requirement",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 6780,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_add_1_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        },
+        {
+          "filename": "test_probe_mul_1_r2.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        },
+        {
+          "key": "R2",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-multi_requirement-2",
+      "defect": false,
+      "defect_class": "clean_multi_requirement",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 6942,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_add_2_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        },
+        {
+          "filename": "test_probe_mul_2_r2.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        },
+        {
+          "key": "R2",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    },
+    {
+      "id": "clean-multi_requirement-3",
+      "defect": false,
+      "defect_class": "clean_multi_requirement",
+      "expected_kind": null,
+      "expected_symbol": null,
+      "expected_file": null,
+      "decision": "passed",
+      "blocked": false,
+      "matched": false,
+      "duration_ms": 9053,
+      "tokens": 0,
+      "cost_usd": 0.0,
+      "findings": [],
+      "probes": [
+        {
+          "filename": "test_probe_add_3_r1.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        },
+        {
+          "filename": "test_probe_mul_3_r2.py",
+          "base_exit": 2,
+          "head_exit": 0,
+          "verdict": "verifies"
+        }
+      ],
+      "matrix": [
+        {
+          "key": "R1",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        },
+        {
+          "key": "R2",
+          "status": "verified",
+          "probe_verdict": "verifies"
+        }
+      ]
+    }
+  ]
+}
